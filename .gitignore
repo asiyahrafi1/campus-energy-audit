@@ -1,0 +1,4 @@
+.venv/
+__pycache__/
+campus_audit.db
+.streamlit/secrets.toml
